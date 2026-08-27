@@ -1,0 +1,119 @@
+    1  mkdir git_class1
+    2  pwd
+    3  mkdir
+    4  mkdir_class1
+    5  cd
+    6  cd ..
+    7  ls
+    8  cd ..
+    9  mkdir git_class
+   10  ls
+   11  cd git_class
+   12  ls
+   13  touch hi.txt
+   14  ls
+   15  nano hi.txt
+   16  cat hi.txt
+   17  mkdir git_class1
+   18  ls
+   19  cd git_class1
+   20  ls
+   21  touch hello.html
+   22  ls
+   23  nano hello.html
+   24  cat hello.html
+   25  touch shrav.py
+   26  ls
+   27  nano shrav.py
+   28  cat shrav.py
+   29  touch prog.js
+   30  ls
+   31  nano prog.js
+   32  cat prog.js
+   33  clear
+   34  git init
+   35  git config user.name "shravya"
+   36  git config user.email"ksshravya08@gmail.com"
+   37  git status
+   38  git add hello.py
+   39  git hi.txt
+   40  git add hello.py
+   41  git status
+   42  git status
+   43  git command -m"these files just say hello"
+   44  git add hi.txt
+   45  clear
+   46  cd git_class
+   47  cd git_class
+   48  cd git_class1
+   49  git init
+   50  git status
+   51  touch file2.py
+   52  nano file2.py
+   53  git status
+   54  git add
+   55  git commit -m "files"
+   56  git config
+   57  git add .
+   58  git status
+   59  git commit -m "files
+   60  git commit -m "files"
+   61  cd git_class1
+   62  git init
+   63  git status
+   64  touch file3.py
+   65  nano file3.py
+   66  git status
+   67  git add .
+   68  git commit -m "files
+   69  git commit -m "files"
+   70  git commit -m "files"
+   71  git status
+   72  git clear
+   73  git clean
+   74  cd git_class3
+   75  cd git_class1
+   76  git init
+   77  git status
+   78  touch file3.py
+   79  nano file3.py
+   80  git status
+   81  git add .
+   82  clear
+   83  cd git_class1
+   84  cd git_class1
+   85  git status
+   86  git commit -m "files"
+   87  git status
+   88  clear
+   89  git init
+   90  git status
+   91  git add .
+   92  git add file4.py
+   93  git add file3.py
+   94  git status
+   95  git commit -m "files"
+   96  clear
+   97  ls
+   98  touch file4.py
+   99  ls
+  100  git add file4.py
+  101  git commit -m "added file4"
+  102  touch file5.py
+  103  git add file5.py
+  104  git commit -m "added file5"
+  105  git commit -m "hello,this is my fav topic"
+  106   clear
+  107  git remote add origin https://github.com/Shravya200478/python.git
+  108  git push -u origin master
+  109   ls
+  110  git add file6.py
+  111  git add file5.py
+  112  git status
+  113  touch file6.py
+  114  ls
+  115  git add file6.py
+  116  git commit -m "added file6"
+  117  git status
+  118  git push -u origin master
+  119  history>git_command.txt
